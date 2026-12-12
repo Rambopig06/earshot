@@ -6,7 +6,7 @@ Earshot is an AI agent for the customer discovery step of an early-stage startup
 
 - Live app: https://rambopig06.github.io/earshot/
 - Code: https://github.com/Rambopig06/earshot
-- Demo video (2 min 45 s): https://youtu.be/0hjksbtPRbM
+- Demo video (2 min 45 s): https://youtu.be/pGRpkrHit0Q
 - No key needed to try it: open the app and press **Open a recorded run**. The agent part was recorded with a free model; the review and decision steps are live.
 
 ## The problem
