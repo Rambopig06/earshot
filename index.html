@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earshot: customer interviews you can check</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">Earshot</span>
+    <span class="tag">Customer interviews in, checked evidence out. You make the call.</span>
+  </div>
+  <button id="btnSettings" class="ghost" type="button">Model: <span id="modelBadge">not set</span></button>
+</header>
+
+<nav class="steps" id="steps">
+  <button data-step="1" type="button"><i>1</i>Interviews</button>
+  <button data-step="2" type="button"><i>2</i>Agent run</button>
+  <button data-step="3" type="button"><i>3</i>Your review</button>
+  <button data-step="4" type="button"><i>4</i>Outputs</button>
+</nav>
+
+<main>
+  <!-- 1 -->
+  <section id="s1" class="panel">
+    <div class="intro">
+      <p>After five customer interviews most founders have pages of notes and a gut feeling. Earshot reads the transcripts, pulls out what people actually said, checks every quote against the transcript, and groups it into themes. Then it stops and waits for you: you keep, edit or drop each theme and decide what to do. Only then does it write your brief, your next interview script and follow-up drafts.</p>
+      <div class="row">
+        <button id="loadSample" type="button">Try with 4 sample interviews</button>
+        <button id="loadReplay" type="button" class="ghost">Open a recorded run (no key needed)</button>
+      </div>
+    </div>
+
+    <h2>What are you testing?</h2>
+    <label class="field">Your hypothesis
+      <textarea id="hyp" rows="2" placeholder="e.g. Owners of small cafés lose hours every week redoing the staff schedule when part-timers swap shifts over chat."></textarea>
+    </label>
+    <label class="field">Who you interviewed
+      <input id="segment" placeholder="e.g. owners of independent cafés with 3 to 15 hourly staff">
+    </label>
+
+    <h2>Interviews</h2>
+    <p class="muted">Paste a transcript or your notes into each box, or load .txt / .md files. One interview per box. Two or more interviews make the patterns meaningful.</p>
+    <div id="interviews"></div>
+    <div class="row">
+      <button id="addInterview" type="button" class="ghost">+ Add interview</button>
+      <label class="filebtn ghost">Load files<input type="file" id="files" multiple accept=".txt,.md,text/plain"></label>
+    </div>
+
+    <fieldset class="privacy">
+      <legend>Privacy</legend>
+      <label class="check"><input type="checkbox" id="redact" checked> Mask emails, phone numbers and links before anything is sent to the model</label>
+      <label class="field">Names to mask, separated by commas
+        <input id="names" placeholder="e.g. Mina, Jules">
+      </label>
+    </fieldset>
+
+    <div class="row end">
+      <span id="s1msg" class="msg"></span>
+      <button id="run" type="button" class="primary">Run the agent</button>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2" class="panel hidden">
+    <h2>Agent run</h2>
+    <p class="muted">One model call per interview, then one call to find patterns. Every quote is checked in code against the transcript the model saw.</p>
+    <ol id="progress" class="progress"></ol>
+    <div class="row end">
+      <span id="s2msg" class="msg"></span>
+      <button id="toReview" type="button" class="primary" disabled>Review the findings</button>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3" class="panel hidden">
+    <div class="checkpoint">
+      <span class="cp">Checkpoint 1 of 2</span>
+      Nothing goes into your brief until you keep it. Edit any title or sentence, remove weak evidence, drop themes you do not believe. Click a quote to see it in the transcript.
+    </div>
+    <div id="replayNote" class="note hidden"></div>
+    <div id="themes"></div>
+    <details id="leftOut" class="leftout"></details>
+    <h3>What the interviews did not answer</h3>
+    <ul id="gaps" class="gaps"></ul>
+
+    <div class="decision">
+      <h3>Your call</h3>
+      <p class="muted">Earshot counts and quotes. It does not decide. Based on the themes you kept:</p>
+      <div id="tally" class="tally"></div>
+      <div class="radios">
+        <label><input type="radio" name="decision" value="go"> Keep going with this hypothesis</label>
+        <label><input type="radio" name="decision" value="change"> Change the hypothesis</label>
+        <label><input type="radio" name="decision" value="more"> Not enough evidence yet: interview more</label>
+      </div>
+      <textarea id="decisionNote" rows="2" placeholder="Why? One or two sentences in your own words. This goes into the brief."></textarea>
+    </div>
+
+    <div class="row end">
+      <span id="s3msg" class="msg"></span>
+      <button id="generate" type="button" class="primary" disabled>Write brief and next steps</button>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4" class="panel hidden">
+    <div id="outNote" class="note hidden"></div>
+    <div class="tabs" id="tabs">
+      <button data-tab="brief" type="button" class="on">Brief</button>
+      <button data-tab="script" type="button">Next interview script</button>
+      <button data-tab="follow" type="button">Follow-ups <span class="pill" id="followCount"></span></button>
+      <button data-tab="time" type="button">Time and cost</button>
+    </div>
+
+    <div id="tab-brief" class="tab">
+      <div class="row">
+        <button id="dlBrief" type="button">Download brief (.md)</button>
+        <button id="copyBrief" type="button" class="ghost">Copy</button>
+        <button id="dlRun" type="button" class="ghost">Save this run (.json)</button>
+      </div>
+      <article id="brief" class="brief"></article>
+    </div>
+
+    <div id="tab-script" class="tab hidden">
+      <p class="muted">Questions about past behaviour get honest answers; questions about the future get polite ones. Earshot flags hypothetical or leading wording in code. Edit freely.</p>
+      <ol id="questions" class="questions"></ol>
+      <button id="addQuestion" type="button" class="ghost">+ Add question</button>
+    </div>
+
+    <div id="tab-follow" class="tab hidden">
+      <div class="checkpoint">
+        <span class="cp">Checkpoint 2 of 2</span>
+        Earshot never sends anything. Each draft stays locked until you approve it; only then can you copy it.
+      </div>
+      <div id="followups"></div>
+    </div>
+
+    <div id="tab-time" class="tab hidden">
+      <div id="timeReport"></div>
+      <label class="field small">How many minutes would you spend synthesising one interview by hand? (your own estimate)
+        <input id="baseline" type="number" min="0" step="5" placeholder="e.g. 45">
+      </label>
+      <div id="timeSaved"></div>
+      <h3>Model calls in this run</h3>
+      <table class="calls"><thead><tr><th>Step</th><th>Model</th><th>Tokens in</th><th>Tokens out</th><th>Seconds</th></tr></thead><tbody id="calls"></tbody></table>
+    </div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer hidden" aria-label="Transcript">
+  <header><span id="drawerTitle"></span><button id="closeDrawer" type="button" class="ghost" aria-label="Close">Close</button></header>
+  <div id="drawerBody" class="transcript"></div>
+</aside>
+
+<dialog id="settings">
+  <form method="dialog" id="settingsForm">
+    <h2>Model and key</h2>
+    <p class="muted">Free models only. No paid API, no credits. Your key stays in this browser and is sent only to the provider you pick.</p>
+    <label class="field">Provider
+      <select id="provider"></select>
+    </label>
+    <p id="providerNote" class="muted small"></p>
+    <label class="field" id="keyRow">API key <a id="keyLink" target="_blank" rel="noopener">get a free key</a>
+      <input id="apiKey" type="password" autocomplete="off" spellcheck="false">
+    </label>
+    <label class="check" id="rememberRow"><input type="checkbox" id="remember"> Remember the key on this device (otherwise it is forgotten when the tab closes)</label>
+    <label class="field" id="baseRow">Address
+      <input id="baseUrl">
+    </label>
+    <div class="row">
+      <label class="field grow">Model
+        <select id="model"><option value="">(load the list first)</option></select>
+      </label>
+      <button id="loadModels" type="button" class="ghost">Load models</button>
+    </div>
+    <p id="settingsMsg" class="msg"></p>
+    <div class="row end">
+      <button id="forget" type="button" class="ghost">Forget saved keys</button>
+      <button value="cancel" class="ghost">Cancel</button>
+      <button id="saveSettings" value="save" class="primary">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<input type="file" id="replayFile" accept=".json,application/json" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>

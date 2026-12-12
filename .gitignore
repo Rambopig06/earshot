@@ -1,0 +1,8 @@
+# team notes and share cards (Korean, not part of the app)
+*.png
+*.py
+참가방법_*.md
+팀원모집_*.md
+설계_*.md
+.DS_Store
+진행상황_*.md

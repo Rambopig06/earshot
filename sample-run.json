@@ -1,0 +1,679 @@
+{
+ "app": "earshot",
+ "version": 1,
+ "created": "2026-12-12T14:37:39.925Z",
+ "ranWith": "Google Gemini · gemini-3.5-flash",
+ "hypothesis": "Owners of small cafés and restaurants lose hours every week redoing the staff schedule when part-timers swap shifts over chat.",
+ "segment": "Owners and managers of independent cafés, bakeries and restaurants with 3 to 15 hourly staff",
+ "interviews": [
+  {
+   "id": "I1",
+   "label": "Café owner near a university (fictional)",
+   "text": "Interviewer: Thanks for making time, [name]. Can you tell me how you plan the week for your staff?\n[name]: Sure. We're small, six tables, and I have five part-timers, all students from the university up the hill. I make the schedule on Sunday night in Excel, take a screenshot and post it in our group chat.\nInterviewer: When was the last time something changed after you posted it?\n[name]: Last Tuesday. Honestly, every week. During exams it's worse. Someone messages at eleven at night saying they have a group project and can someone take their Thursday shift. Then three people reply, two say maybe, and I have to figure out who actually agreed.\nInterviewer: What do you do then?\n[name]: I go back into Excel, change the names, take a new screenshot and post it again. Then someone still looks at the old screenshot. Two weeks ago two people showed up for the same morning shift and nobody came for the afternoon, so I covered it myself.\nInterviewer: How much time does that take you in a normal week?\n[name]: In a normal week maybe an hour. In exam weeks it's more like three hours, spread over late nights, which is the worst part. I'm answering messages at midnight.\nInterviewer: Have you tried anything else?\n[name]: I signed up for a free trial of a scheduling app last spring. The students just wouldn't install another app. After two weeks everyone was back in the group chat, so I cancelled it.\nInterviewer: Is anything else hard about having student staff?\n[name]: Last-minute cancellations. A swap I can live with, because at least someone takes the shift. When someone says they're sick an hour before opening, that's when I panic.\nInterviewer: Anything about paying for a tool?\n[name]: If it worked inside the chat we already use, I'd pay something like the price of a few coffees a month. But not another app they have to download.\nInterviewer: Can I follow up with you later?\n[name]: Of course, write to me at [email]."
+  },
+  {
+   "id": "I2",
+   "label": "Bakery branch manager, 12 staff (fictional)",
+   "text": "Interviewer: [name], you manage the bakery branch near the station, right? How do shifts work there?\n[name]: Yes, twelve people, a mix of full-time and part-time. Head office gives us a scheduling system, so the rota lives there. People request swaps in the app and I approve them.\nInterviewer: How did the last swap go?\n[name]: Fine, to be honest. Someone asked on Monday, the other person accepted, I clicked approve. It took me about thirty seconds. The software is boring but it does that part well.\nInterviewer: So what is hard about staffing for you?\n[name]: Six a.m. phone calls. Our first shift starts at five-thirty for baking. If someone calls in sick at six, the app doesn't help me. I have a printed list of who usually says yes, and I call down the list one by one. Last month I made eleven calls on one morning before someone picked up.\nInterviewer: How often does that happen?\n[name]: Two or three times a month. In flu season more like once a week.\nInterviewer: What does it cost you when nobody comes?\n[name]: The display isn't full when we open, and we lose the commuter rush. On a bad morning that's maybe a fifth of the day's sales gone before nine.\nInterviewer: Did you look for something to fix that?\n[name]: I asked head office if the app can send an alert to everyone who's free. It can't. They said it's on the roadmap, which means never.\nInterviewer: Could a group message work instead?\n[name]: People mute group chats at night. A call wakes them up. That's why I still call.\nInterviewer: Who decides which tools the branch uses?\n[name]: Head office. I can't buy software for the branch myself, even if it's cheap. I'd have to make a case to the regional manager.\nInterviewer: Can I call you back if I have more questions?\n[name]: Sure, my mobile is [phone]."
+  },
+  {
+   "id": "I3",
+   "label": "Bubble tea shop owner, 3 staff (fictional)",
+   "text": "Interviewer: [name], how many people work at the tea shop?\n[name]: Three, plus me. My cousin, my cousin's best friend, and a guy from my old football team.\nInterviewer: How do you handle the schedule?\n[name]: There's no real schedule. We have a chat with the four of us and we just talk. If someone can't come, they say it and someone else says okay. Honestly it's not a problem for us.\nInterviewer: When was the last time it went wrong?\n[name]: I can't remember it going wrong. Maybe once someone was late. We're friends, so people cover for each other.\nInterviewer: Is there anything about staff that takes up your time?\n[name]: The end of the month. I pay by the hour, and after a month of everyone swapping in the chat, I have to scroll back through hundreds of messages to work out who actually worked which shift. That takes me a whole Sunday afternoon, maybe four hours. Last month I paid my cousin for a shift she had swapped away, and it was awkward to ask for it back.\nInterviewer: How do you track hours now?\n[name]: A notebook by the till, in theory. In practice people forget to write in it, so the chat is the real record.\nInterviewer: Have you looked at tools for that?\n[name]: My accountant suggested a time clock app. It felt too corporate for four friends. I don't want to make them clock in like a factory.\nInterviewer: If you could change one thing?\n[name]: Just knowing who worked what, without the Sunday scroll."
+  },
+  {
+   "id": "I4",
+   "label": "Brunch restaurant co-owner, 9 part-timers (fictional)",
+   "text": "Interviewer: [name], can you walk me through how swaps happen at the restaurant?\n[name]: We have nine part-timers and a WhatsApp group. Anyone can ask for a swap there, but they need my okay before it counts.\nInterviewer: Why does it need your okay?\n[name]: Because not everyone can do everything. On a Saturday I need at least one person on the espresso machine who really knows it. If two new people swap in, the coffee line stops and the whole brunch falls apart. That happened in March and we had reviews about forty-minute waits.\nInterviewer: How do you check that?\n[name]: In my head, mostly. There's a whiteboard in the back office with who can do bar, floor and kitchen. When a swap request comes in, I look at the photo of the whiteboard on my phone and check who's left on that shift.\nInterviewer: How long does that take?\n[name]: Each one is a couple of minutes, but they come all day. I'd say twenty minutes a day, every day, and I'm often doing it while I'm on the floor myself.\nInterviewer: What happens after you approve?\n[name]: I update the schedule sheet, and at the end of the month I send my accountant the hours. If I forgot to update the sheet, the hours are wrong, and I find out when someone says their pay is short.\nInterviewer: Have you tried a scheduling app?\n[name]: We tried one two years ago. The staff liked swapping in it, but it let them swap without checking skills, so I turned that off, and then it was pointless.\nInterviewer: Do you pay for anything for staff management now?\n[name]: Nothing. If something did the skills check for me and just asked me yes or no, I would pay for that. I'd rather pay than do the checking.\nInterviewer: Thank you, [name], this is really helpful."
+  }
+ ],
+ "extractions": [
+  {
+   "id": "I1",
+   "who": "Owner of a small café with six tables and five student part-time employees.",
+   "observations": [
+    {
+     "id": "I1-1",
+     "interview": "I1",
+     "kind": "context",
+     "summary": "Manages a small café employing five university student part-timers.",
+     "modelQuote": "We're small, six tables, and I have five part-timers, all students from the university up the hill.",
+     "quote": "We're small, six tables, and I have five part-timers, all students from the university up the hill",
+     "check": "exact",
+     "line": 2,
+     "start": 113,
+     "end": 211,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-2",
+     "interview": "I1",
+     "kind": "workaround",
+     "summary": "Creates weekly schedules in Excel and posts screenshot updates in a group chat.",
+     "modelQuote": "I make the schedule on Sunday night in Excel, take a screenshot and post it in our group chat.",
+     "quote": "I make the schedule on Sunday night in Excel, take a screenshot and post it in our group chat",
+     "check": "exact",
+     "line": 2,
+     "start": 213,
+     "end": 306,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-3",
+     "interview": "I1",
+     "kind": "cost",
+     "summary": "Spends one to three hours per week redoing schedules, often late at night.",
+     "modelQuote": "In a normal week maybe an hour. In exam weeks it's more like three hours, spread over late nights, which is the worst part.",
+     "quote": "In a normal week maybe an hour. In exam weeks it's more like three hours, spread over late nights, which is the worst part",
+     "check": "exact",
+     "line": 8,
+     "start": 1014,
+     "end": 1136,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-4",
+     "interview": "I1",
+     "kind": "pain",
+     "summary": "Outdated schedule screenshots caused shift miscommunications, forcing the owner to cover an afternoon shift.",
+     "modelQuote": "Two weeks ago two people showed up for the same morning shift and nobody came for the afternoon, so I covered it myself.",
+     "quote": "Two weeks ago two people showed up for the same morning shift and nobody came for the afternoon, so I covered it myself",
+     "check": "exact",
+     "line": 6,
+     "start": 821,
+     "end": 940,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-5",
+     "interview": "I1",
+     "kind": "tool",
+     "summary": "Tested a scheduling app trial but quit because staff refused to install a new app.",
+     "modelQuote": "I signed up for a free trial of a scheduling app last spring. The students just wouldn't install another app.",
+     "quote": "I signed up for a free trial of a scheduling app last spring. The students just wouldn't install another app",
+     "check": "exact",
+     "line": 10,
+     "start": 1225,
+     "end": 1333,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-6",
+     "interview": "I1",
+     "kind": "pain",
+     "summary": "Finds last-minute sick calls panicking, whereas shift swaps are tolerable.",
+     "modelQuote": "Last-minute cancellations. A swap I can live with, because at least someone takes the shift. When someone says they're sick an hour before opening, that's when I panic.",
+     "quote": "Last-minute cancellations. A swap I can live with, because at least someone takes the shift. When someone says they're sick an hour before opening, that's when I panic",
+     "check": "exact",
+     "line": 12,
+     "start": 1478,
+     "end": 1645,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    },
+    {
+     "id": "I1-7",
+     "interview": "I1",
+     "kind": "budget",
+     "summary": "Willing to pay a small fee monthly for a tool built into existing chat software.",
+     "modelQuote": "If it worked inside the chat we already use, I'd pay something like the price of a few coffees a month.",
+     "quote": "If it worked inside the chat we already use, I'd pay something like the price of a few coffees a month",
+     "check": "exact",
+     "line": 14,
+     "start": 1702,
+     "end": 1804,
+     "hypothesis": "supports",
+     "weight": "weak"
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "who": "Manager of a bakery branch with twelve staff whose scheduling system is mandated by head office.",
+   "observations": [
+    {
+     "id": "I2-1",
+     "interview": "I2",
+     "kind": "tool",
+     "summary": "Shift swaps are handled through an existing scheduling app requiring only manager approval.",
+     "modelQuote": "People request swaps in the app and I approve them.",
+     "quote": "People request swaps in the app and I approve them",
+     "check": "exact",
+     "line": 2,
+     "start": 230,
+     "end": 280,
+     "hypothesis": "contradicts",
+     "weight": "strong"
+    },
+    {
+     "id": "I2-2",
+     "interview": "I2",
+     "kind": "cost",
+     "summary": "Approving a shift swap through the app takes thirty seconds.",
+     "modelQuote": "Someone asked on Monday, the other person accepted, I clicked approve. It took me about thirty seconds.",
+     "quote": "Someone asked on Monday, the other person accepted, I clicked approve. It took me about thirty seconds",
+     "check": "exact",
+     "line": 4,
+     "start": 349,
+     "end": 451,
+     "hypothesis": "contradicts",
+     "weight": "strong"
+    },
+    {
+     "id": "I2-3",
+     "interview": "I2",
+     "kind": "pain",
+     "summary": "The main problem is finding last-minute morning cover when staff call in sick early.",
+     "modelQuote": "If someone calls in sick at six, the app doesn't help me. I have a printed list of who usually says yes, and I call down the list one by one.",
+     "quote": "If someone calls in sick at six, the app doesn't help me. I have a printed list of who usually says yes, and I call down the list one by one",
+     "check": "exact",
+     "line": 6,
+     "start": 637,
+     "end": 777,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    },
+    {
+     "id": "I2-4",
+     "interview": "I2",
+     "kind": "cost",
+     "summary": "Finding morning shift cover required making eleven sequential phone calls on one occasion.",
+     "modelQuote": "Last month I made eleven calls on one morning before someone picked up.",
+     "quote": "Last month I made eleven calls on one morning before someone picked up",
+     "check": "exact",
+     "line": 6,
+     "start": 779,
+     "end": 849,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    },
+    {
+     "id": "I2-5",
+     "interview": "I2",
+     "kind": "cost",
+     "summary": "Opening understaffed on bad mornings can cost up to twenty percent of daily revenue.",
+     "modelQuote": "On a bad morning that's maybe a fifth of the day's sales gone before nine.",
+     "quote": "On a bad morning that's maybe a fifth of the day's sales gone before nine",
+     "check": "exact",
+     "line": 10,
+     "start": 1095,
+     "end": 1168,
+     "hypothesis": "unrelated",
+     "weight": "medium"
+    },
+    {
+     "id": "I2-6",
+     "interview": "I2",
+     "kind": "budget",
+     "summary": "Branch managers cannot purchase tools directly, even cheap ones, without regional manager approval.",
+     "modelQuote": "Head office. I can't buy software for the branch myself, even if it's cheap.",
+     "quote": "Head office. I can't buy software for the branch myself, even if it's cheap",
+     "check": "exact",
+     "line": 16,
+     "start": 1564,
+     "end": 1639,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "who": "Owner of a small tea shop operating with three part-time staff who are friends and relatives.",
+   "observations": [
+    {
+     "id": "I3-1",
+     "interview": "I3",
+     "kind": "context",
+     "summary": "Informal shift swaps over group chat cause no scheduling problems for the team",
+     "modelQuote": "There's no real schedule. We have a chat with the four of us and we just talk. If someone can't come, they say it and someone else says okay. Honestly it's not a problem for us.",
+     "quote": "There's no real schedule. We have a chat with the four of us and we just talk. If someone can't come, they say it and someone else says okay. Honestly it's not a problem for us",
+     "check": "exact",
+     "line": 4,
+     "start": 209,
+     "end": 385,
+     "hypothesis": "contradicts",
+     "weight": "strong"
+    },
+    {
+     "id": "I3-2",
+     "interview": "I3",
+     "kind": "cost",
+     "summary": "Reconciling monthly payroll by reading chat message history takes four hours every month",
+     "modelQuote": "after a month of everyone swapping in the chat, I have to scroll back through hundreds of messages to work out who actually worked which shift. That takes me a whole Sunday afternoon, maybe four hours.",
+     "quote": "after a month of everyone swapping in the chat, I have to scroll back through hundreds of messages to work out who actually worked which shift. That takes me a whole Sunday afternoon, maybe four hours",
+     "check": "exact",
+     "line": 8,
+     "start": 676,
+     "end": 876,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    },
+    {
+     "id": "I3-3",
+     "interview": "I3",
+     "kind": "pain",
+     "summary": "Accidentally overpaid an employee due to confusion over shift swaps recorded in chat",
+     "modelQuote": "Last month I paid my cousin for a shift she had swapped away, and it was awkward to ask for it back.",
+     "quote": "Last month I paid my cousin for a shift she had swapped away, and it was awkward to ask for it back",
+     "check": "exact",
+     "line": 8,
+     "start": 878,
+     "end": 977,
+     "hypothesis": "unrelated",
+     "weight": "medium"
+    },
+    {
+     "id": "I3-4",
+     "interview": "I3",
+     "kind": "workaround",
+     "summary": "Attempts to track shifts in a physical notebook, but staff forget to write in it",
+     "modelQuote": "A notebook by the till, in theory. In practice people forget to write in it, so the chat is the real record.",
+     "quote": "A notebook by the till, in theory. In practice people forget to write in it, so the chat is the real record",
+     "check": "exact",
+     "line": 10,
+     "start": 1028,
+     "end": 1135,
+     "hypothesis": "unrelated",
+     "weight": "strong"
+    },
+    {
+     "id": "I3-5",
+     "interview": "I3",
+     "kind": "objection",
+     "summary": "Rejected time clock apps because they feel too formal and corporate for a small friendly team",
+     "modelQuote": "My accountant suggested a time clock app. It felt too corporate for four friends. I don't want to make them clock in like a factory.",
+     "quote": "My accountant suggested a time clock app. It felt too corporate for four friends. I don't want to make them clock in like a factory",
+     "check": "exact",
+     "line": 12,
+     "start": 1193,
+     "end": 1324,
+     "hypothesis": "unrelated",
+     "weight": "medium"
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "who": "Manager or owner of a restaurant managing nine part-time staff members.",
+   "observations": [
+    {
+     "id": "I4-1",
+     "interview": "I4",
+     "kind": "context",
+     "summary": "Uses a WhatsApp group for staff shift swaps, requiring manual approval for each change",
+     "modelQuote": "We have nine part-timers and a WhatsApp group. Anyone can ask for a swap there, but they need my okay before it counts.",
+     "quote": "We have nine part-timers and a WhatsApp group. Anyone can ask for a swap there, but they need my okay before it counts",
+     "check": "exact",
+     "line": 2,
+     "start": 89,
+     "end": 207,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I4-2",
+     "interview": "I4",
+     "kind": "pain",
+     "summary": "Unchecked shift swaps previously caused long customer wait times and negative online reviews",
+     "modelQuote": "If two new people swap in, the coffee line stops and the whole brunch falls apart. That happened in March and we had reviews about forty-minute waits.",
+     "quote": "If two new people swap in, the coffee line stops and the whole brunch falls apart. That happened in March and we had reviews about forty-minute waits",
+     "check": "exact",
+     "line": 4,
+     "start": 384,
+     "end": 533,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I4-3",
+     "interview": "I4",
+     "kind": "workaround",
+     "summary": "Checks shift coverage by looking at a photo of a skills whiteboard on a smartphone",
+     "modelQuote": "When a swap request comes in, I look at the photo of the whiteboard on my phone and check who's left on that shift.",
+     "quote": "When a swap request comes in, I look at the photo of the whiteboard on my phone and check who's left on that shift",
+     "check": "exact",
+     "line": 6,
+     "start": 679,
+     "end": 793,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I4-4",
+     "interview": "I4",
+     "kind": "cost",
+     "summary": "Spends twenty minutes daily checking and managing shift swaps, often while working on floor",
+     "modelQuote": "I'd say twenty minutes a day, every day, and I'm often doing it while I'm on the floor myself.",
+     "quote": "I'd say twenty minutes a day, every day, and I'm often doing it while I'm on the floor myself",
+     "check": "exact",
+     "line": 8,
+     "start": 897,
+     "end": 990,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I4-5",
+     "interview": "I4",
+     "kind": "pain",
+     "summary": "Failing to manually update the schedule leads to incorrect end-of-month pay for staff",
+     "modelQuote": "If I forgot to update the sheet, the hours are wrong, and I find out when someone says their pay is short.",
+     "quote": "If I forgot to update the sheet, the hours are wrong, and I find out when someone says their pay is short",
+     "check": "exact",
+     "line": 10,
+     "start": 1134,
+     "end": 1239,
+     "hypothesis": "supports",
+     "weight": "medium"
+    },
+    {
+     "id": "I4-6",
+     "interview": "I4",
+     "kind": "tool",
+     "summary": "Stopped using a scheduling software product because it lacked automated skill-matching checks for swaps",
+     "modelQuote": "The staff liked swapping in it, but it let them swap without checking skills, so I turned that off, and then it was pointless.",
+     "quote": "The staff liked swapping in it, but it let them swap without checking skills, so I turned that off, and then it was pointless",
+     "check": "exact",
+     "line": 12,
+     "start": 1323,
+     "end": 1448,
+     "hypothesis": "supports",
+     "weight": "strong"
+    },
+    {
+     "id": "I4-7",
+     "interview": "I4",
+     "kind": "budget",
+     "summary": "Expresses willingness to pay for a tool that automates employee skill checks during shift swaps",
+     "modelQuote": "If something did the skills check for me and just asked me yes or no, I would pay for that.",
+     "quote": "If something did the skills check for me and just asked me yes or no, I would pay for that",
+     "check": "exact",
+     "line": 14,
+     "start": 1530,
+     "end": 1620,
+     "hypothesis": "supports",
+     "weight": "weak"
+    }
+   ]
+  }
+ ],
+ "agentThemes": [
+  {
+   "title": "Manual shift swap checks cause errors and time loss",
+   "insight": "Managers relying on chat messages or spreadsheets spend considerable daily and weekly time manually verifying staff qualifications and updating schedules to prevent understaffing.",
+   "effect": "supports",
+   "evidence": [
+    "I1-2",
+    "I1-3",
+    "I1-4",
+    "I4-1",
+    "I4-2",
+    "I4-3",
+    "I4-4"
+   ],
+   "status": "open"
+  },
+  {
+   "title": "Standalone apps face adoption resistance from hourly staff",
+   "insight": "Small business owners struggle to adopt traditional scheduling software because part-time staff resist downloading extra apps or view formal scheduling tools as overly corporate.",
+   "effect": "mixed",
+   "evidence": [
+    "I1-5",
+    "I3-5",
+    "I4-6"
+   ],
+   "status": "open"
+  },
+  {
+   "title": "Emergency sick calls cause severe operational disruption",
+   "insight": "Managers find unexpected, last-minute sick call-outs far more stressful than planned shift swaps, often forcing rapid manual outreach and threatening daily revenue.",
+   "effect": "new",
+   "evidence": [
+    "I1-6",
+    "I2-3",
+    "I2-4",
+    "I2-5"
+   ],
+   "status": "open"
+  },
+  {
+   "title": "Unrecorded chat swaps complicate monthly payroll processing",
+   "insight": "When shift changes occur informally in messaging threads, business owners lose significant time auditing chat logs at month-end, frequently resulting in pay inaccuracies.",
+   "effect": "new",
+   "evidence": [
+    "I3-2",
+    "I3-3",
+    "I3-4",
+    "I4-5"
+   ],
+   "status": "open"
+  },
+  {
+   "title": "Corporate-mandated tools streamline shift swap approvals",
+   "insight": "In multi-branch settings where head office mandates dedicated management software, approving peer shift swaps takes seconds and presents minimal friction.",
+   "effect": "contradicts",
+   "evidence": [
+    "I2-1",
+    "I2-2",
+    "I2-6"
+   ],
+   "status": "open"
+  }
+ ],
+ "gaps": [
+  "What specific team size or operational complexity causes informal chat-based scheduling to break down completely?",
+  "Whether part-time employees would engage with web-based micro-apps launched directly inside existing chat platforms like WhatsApp.",
+  "How much independent owners are willing to pay per month for an in-chat automation tool versus standalone software."
+ ],
+ "unthemed": [
+  "I1-1",
+  "I1-7",
+  "I3-1",
+  "I4-7"
+ ],
+ "review": {
+  "themes": [
+   {
+    "title": "Manual shift swap checks cause errors and time loss",
+    "insight": "Managers relying on chat messages or spreadsheets spend considerable daily and weekly time manually verifying staff qualifications and updating schedules to prevent understaffing.",
+    "effect": "supports",
+    "evidence": [
+     "I1-2",
+     "I1-3",
+     "I1-4",
+     "I4-1",
+     "I4-2",
+     "I4-3",
+     "I4-4"
+    ],
+    "status": "kept"
+   },
+   {
+    "title": "Standalone apps face adoption resistance from hourly staff",
+    "insight": "Small business owners struggle to adopt traditional scheduling software because part-time staff resist downloading extra apps or view formal scheduling tools as overly corporate.",
+    "effect": "mixed",
+    "evidence": [
+     "I1-5",
+     "I3-5",
+     "I4-6"
+    ],
+    "status": "kept"
+   },
+   {
+    "title": "Emergency sick calls cause severe operational disruption",
+    "insight": "Managers find unexpected, last-minute sick call-outs far more stressful than planned shift swaps, often forcing rapid manual outreach and threatening daily revenue.",
+    "effect": "new",
+    "evidence": [
+     "I1-6",
+     "I2-3",
+     "I2-4",
+     "I2-5"
+    ],
+    "status": "kept"
+   },
+   {
+    "title": "Unrecorded chat swaps complicate monthly payroll processing",
+    "insight": "When shift changes occur informally in messaging threads, business owners lose significant time auditing chat logs at month-end, frequently resulting in pay inaccuracies.",
+    "effect": "new",
+    "evidence": [
+     "I3-2",
+     "I3-3",
+     "I3-4",
+     "I4-5"
+    ],
+    "status": "kept"
+   },
+   {
+    "title": "Corporate-mandated tools streamline shift swap approvals",
+    "insight": "In multi-branch settings where head office mandates dedicated management software, approving peer shift swaps takes seconds and presents minimal friction.",
+    "effect": "contradicts",
+    "evidence": [
+     "I2-1",
+     "I2-2",
+     "I2-6"
+    ],
+    "status": "kept"
+   }
+  ],
+  "decision": {
+   "choice": "change",
+   "note": "Swaps alone are a weak pain. Skill checks on swaps, 6 a.m. sick calls and payroll after swaps came up more, so the next round tests those."
+  },
+  "reviewMs": 14371.600000023842
+ },
+ "outputs": {
+  "headline": "Informal shift swaps create minor friction, but last-minute sick calls, unverified skill swaps, and manual payroll updates cause the main operational pain.",
+  "soWhat": [
+   {
+    "theme": 0,
+    "title": "Manual shift swap checks cause errors and time loss",
+    "text": "Focus future interview questions on how managers verify specific staff qualifications or skill coverage when shift changes occur."
+   },
+   {
+    "theme": 1,
+    "title": "Standalone apps face adoption resistance from hourly staff",
+    "text": "Explore lightweight solutions that operate within existing messaging tools rather than requiring standalone app downloads."
+   },
+   {
+    "theme": 2,
+    "title": "Emergency sick calls cause severe operational disruption",
+    "text": "Test messaging and workflow concepts specifically targeting 6 a.m. emergency absence coverage and rapid replacement workflows."
+   },
+   {
+    "theme": 3,
+    "title": "Unrecorded chat swaps complicate monthly payroll processing",
+    "text": "Investigate how managers currently reconcile chat histories into payroll and measure the exact time lost on monthly audits."
+   },
+   {
+    "theme": 4,
+    "title": "Corporate-mandated tools streamline shift swap approvals",
+    "text": "Screen out managers locked into corporate-mandated software and narrow focus to independent owners who control their tool selection."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tell me about the last time someone called in sick right before an opening shift—what did you do first?",
+    "why": "Understand real past handling and immediate friction during morning absence emergencies."
+   },
+   {
+    "q": "Walk me through the last shift swap that went wrong—what specific requirement was missed?",
+    "why": "Identify how skill checks or qualification gaps fail during peer-to-peer swaps."
+   },
+   {
+    "q": "When you processed payroll last month, how exactly did you calculate hours for staff who swapped shifts?",
+    "why": "Quantify the operational time spent auditing chat logs or paper records for payroll."
+   },
+   {
+    "q": "At what point in your business did managing schedules over group chat start feeling messy?",
+    "why": "Pinpoint the team size where informal chat-based scheduling breaks down completely."
+   },
+   {
+    "q": "Tell me about the last digital tool you asked your staff to adoption—how did that go?",
+    "why": "Evaluate past staff adoption resistance to new workflow tools or app downloads."
+   },
+   {
+    "q": "What did you spend money on last month to solve operational problems in your business?",
+    "why": "Assess real willingness to pay for business management and workflow automation tools."
+   }
+  ],
+  "followups": [
+   {
+    "interview": "I1",
+    "message": "Hi [name], thanks for sharing your scheduling experience. You mentioned spending extra hours resolving shift overlaps during exam weeks. When someone calls in sick right before opening, how do you decide who to reach out to first?",
+    "approved": null
+   },
+   {
+    "interview": "I2",
+    "message": "Hi [name], thank you for speaking with me. You mentioned using a printed list to call staff when someone calls in sick at 6 a.m. Could you share how you decide who to call first on that list?",
+    "approved": null
+   },
+   {
+    "interview": "I3",
+    "message": "Hi [name], thanks for your time. You noted that scrolling through chat histories for payroll took a whole Sunday afternoon. How do you currently track shift swaps that happen right before the end of the pay period?",
+    "approved": null
+   },
+   {
+    "interview": "I4",
+    "message": "Hi [name], thank you for sharing your experience. You mentioned turning off an app because it didn't check staff skills before swaps. What specific skill mismatches have caused the biggest issues when staff swap shifts?",
+    "approved": null
+   }
+  ]
+ },
+ "log": [
+  {
+   "step": "extract I1",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 896,
+   "outTok": 3242,
+   "ms": 20361.399999976158
+  },
+  {
+   "step": "extract I2",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 894,
+   "outTok": 2153,
+   "ms": 13908
+  },
+  {
+   "step": "extract I3",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 794,
+   "outTok": 2445,
+   "ms": 14433.399999976158
+  },
+  {
+   "step": "extract I4",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 857,
+   "outTok": 2125,
+   "ms": 11609.600000023842
+  },
+  {
+   "step": "synthesize",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 1792,
+   "outTok": 3260,
+   "ms": 16028.199999928474
+  },
+  {
+   "step": "write",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash",
+   "inTok": 1400,
+   "outTok": 2309,
+   "ms": 15456.5
+  }
+ ],
+ "agentMs": 76348.39999997616
+}
