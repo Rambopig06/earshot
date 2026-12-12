@@ -4,7 +4,8 @@ Customer interviews in, checked evidence out. You make the call.
 
 Earshot is an AI agent for the customer discovery step of an early-stage startup. A founder pastes the transcripts or notes of their interviews. Earshot pulls out what people actually said, checks every quote against the transcript in code, groups the evidence into themes for and against the founder's hypothesis, and then stops. The founder keeps, edits or drops each theme and makes the decision. Only then does Earshot write the brief, the next interview script and follow-up drafts, and every follow-up stays locked until the founder approves it.
 
-- Live app: TODO (GitHub Pages link)
+- Live app: https://rambopig06.github.io/earshot/
+- Code: https://github.com/Rambopig06/earshot
 - Demo video (under 3 minutes): TODO
 - No key needed to try it: open the app and press **Open a recorded run**. The agent part was recorded with a free model; the review and decision steps are live.
 
