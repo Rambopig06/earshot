@@ -32,7 +32,7 @@ flowchart LR
 
 1. **Interviews.** Hypothesis, who you talked to, one box per interview. Names, emails, phone numbers and links are masked before anything leaves the browser.
 2. **Agent run.** One call per interview returns observations (pain, workaround, cost, tool, budget, objection, context), each with a quote the model says is verbatim. Code then looks for that quote in the transcript: `exact`, `close` (80%+ of the words in one passage, and the transcript's own words are shown), or `not found` (the observation is dropped and listed so you can see it). One more call groups the verified observations into themes and lists what the interviews did not answer. How many interviews back each theme is counted in code, not by the model.
-3. **Your review (checkpoint 1).** Every theme shows its evidence with interview and line number; click a quote to see it highlighted in the transcript. Edit titles and sentences, change whether a theme supports or contradicts the hypothesis, remove weak evidence, keep or drop. The write step is disabled until every theme is decided and the founder picks a call: keep going, change the hypothesis, or interview more.
+3. **Your review (checkpoint 1).** If the agent left out verified evidence against the hypothesis, a warning says so first and the founder can turn it into a theme. Every theme shows its evidence with interview and line number; click a quote to see it highlighted in the transcript. Edit titles and sentences, change whether a theme supports or contradicts the hypothesis, remove weak evidence, keep or drop. The write step is disabled until every theme is decided and the founder picks a call: keep going, change the hypothesis, or interview more.
 4. **Outputs.** A markdown brief (quotes are inserted by code from the transcript, never rewritten by the model), a next interview script with leading or hypothetical wording flagged by code, follow-up drafts that must be approved one by one (Earshot never sends anything), and a time and cost report for the run.
 
 ## Human judgment
@@ -105,7 +105,7 @@ TODO: measured numbers. Method: one team member synthesises the 4 sample intervi
 **Failure cases seen in testing**
 - Google retired `gemini-2.5-flash` for new keys (404 "no longer available to new users"). Earshot now lists `gemini-flash-latest` and the newest stable flash models first, and shows the provider's error in plain words if a model is gone.
 - In the recorded run the model wrote "the last digital tool you asked your staff to adoption". Wording mistakes like this are why the next interview script is editable and goes through the founder.
-- 4 of 25 verified observations fit no theme. They are not hidden: the review screen lists them under "Left out by the agent" with a link to the transcript.
+- 4 of 25 verified observations fit no theme. One of them was the clearest evidence against the hypothesis: the bubble tea owner saying swaps are "not a problem for us". The model had tagged it `contradicts` itself and still left it out of every theme. Earshot now checks this in code: when verified evidence against the hypothesis is left out, a warning appears at the top of the review, and the founder can turn any left-out observation into its own theme with one click.
 - In developer tests with a stand-in model, an invented quote and a reworded quote were caught by the quote check (`not found` and `close`). In the recorded Gemini run all 25 quotes matched the transcript exactly.
 
 ## Files

@@ -208,10 +208,29 @@ function renderReview() {
   const lo = $('#leftOut');
   lo.innerHTML = `<summary>Left out by the agent (${missing.length + loose.length})</summary><ul>
     ${missing.map((o) => `<li><span class="badge missing">not in transcript</span> ${o.interview}: “${esc(o.modelQuote)}” <span class="muted">(the model's quote could not be found, so it was not used)</span></li>`).join('')}
-    ${loose.map((o) => `<li><span class="badge exact">verified</span> ${o.interview}: ${esc(o.summary)} <button type="button" class="link" data-show="${o.id}">show</button> <span class="muted">(fit no theme)</span></li>`).join('')}
+    ${loose.map((o) => `<li><span class="badge exact">verified</span> ${o.interview}: ${esc(o.summary)}${o.hypothesis === 'contradicts' ? ' <span class="effect contradicts">contradicts</span>' : ''} <button type="button" class="link" data-show="${o.id}">show</button> <button type="button" class="link" data-promote="${o.id}">make it a theme</button></li>`).join('')}
   </ul>`;
   lo.classList.toggle('hidden', !missing.length && !loose.length);
   $$('[data-show]', lo).forEach((b) => (b.onclick = () => openTranscript(b.dataset.show)));
+  $$('[data-promote]', lo).forEach((b) => (b.onclick = () => {
+    const o = obs.get(b.dataset.promote);
+    S.unthemed = S.unthemed.filter((x) => x !== o.id);
+    S.themes.push({
+      title: o.summary, insight: '', evidence: [o.id], status: 'open', byFounder: true,
+      effect: o.hypothesis === 'contradicts' ? 'contradicts' : o.hypothesis === 'supports' ? 'supports' : 'new',
+    });
+    renderReview();
+  }));
+
+  // Code check against a known model bias: evidence against the hypothesis quietly left out.
+  const against = loose.filter((o) => o.hypothesis === 'contradicts' && o.weight !== 'weak');
+  const warn = $('#againstWarn');
+  warn.classList.toggle('hidden', !against.length);
+  if (against.length) lo.open = true;
+  if (against.length) {
+    warn.innerHTML = `The agent left out ${against.length} verified observation${against.length > 1 ? 's' : ''} that contradict${against.length > 1 ? '' : 's'} your hypothesis. Look before you decide: ${against.map((o) => `<button type="button" class="link" data-show="${o.id}">${o.interview}: ${esc(o.summary)}</button>`).join(', ')}. You can turn ${against.length > 1 ? 'them' : 'it'} into a theme under "Left out by the agent".`;
+    $$('[data-show]', warn).forEach((b) => (b.onclick = () => openTranscript(b.dataset.show)));
+  }
 
   $('#gaps').innerHTML = S.gaps.map((g) => `<li>${esc(g)}</li>`).join('') || '<li class="muted">None listed.</li>';
   const note = $('#replayNote');

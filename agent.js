@@ -222,7 +222,7 @@ export function buildBrief(s) {
   kept.forEach((t, i) => {
     const r = reach(t, obsById);
     out.push(`### ${i + 1}. ${t.title}`, '');
-    out.push(`${t.effect} · heard in ${r.length} of ${n} interviews (${r.join(', ')})`, '');
+    out.push(`${t.effect} · heard in ${r.length} of ${n} interviews (${r.join(', ')})${t.byFounder ? ' · added by the founder from evidence the agent left out' : ''}`, '');
     if (t.insight) out.push(t.insight, '');
     for (const id of t.evidence) {
       const o = obsById.get(id);
