@@ -9,6 +9,8 @@ Earshot is an AI agent for the customer discovery step of an early-stage startup
 - Demo video (2 min 45 s): https://youtu.be/pGRpkrHit0Q
 - No key needed to try it: open the app and press **Open a recorded run**. The agent part was recorded with a free model; the review and decision steps are live.
 
+![Earshot review step: every quote is checked against the transcript before the founder keeps or drops a theme](screenshot.png)
+
 ## The problem
 
 After a week of interviews a founder has five to ten transcripts and a feeling. Turning them into something you can act on means rereading everything, copying quotes into a doc, counting who said what, and being honest about the interviews that did not fit. It is slow, and it is easy to remember the quotes you liked and forget the ones that hurt.
