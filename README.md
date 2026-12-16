@@ -85,7 +85,14 @@ Code: written by the team with help from an AI coding assistant (Claude by Anthr
 
 ## Time saved
 
-TODO: measured numbers. Method: one team member synthesises the 4 sample interviews by hand (reread, pull quotes, group, write a one-page brief) and times it; another runs Earshot on the same interviews, including the review step, and times it. Both numbers go here, with the date and who did it. The app's Time and cost tab shows agent time and review time for every run, and compares them with the user's own baseline estimate; it does not invent a baseline.
+| | By hand | With Earshot |
+|---|---|---|
+| 4 sample interviews | 34 min 17 s | 2 min 35 s (1 min 16 s agent time + 1 min 19 s review) |
+| Saved | | 31 min 42 s (92%) |
+
+Method: on December 16, 2026 one team member did the whole task by hand on the four sample interviews (reread, pull quotes with line numbers, group and count, write a one-page summary with the next questions) and timed it with a stopwatch. The same person timed the review step in the app on the recorded run; the agent time is from that recorded run (Time and cost tab). It is one person and one set of interviews, and they had already seen the app's themes before working by hand, so treat it as a first measurement, not a benchmark.
+
+The app's Time and cost tab shows agent time and review time for every run, and compares them with the user's own baseline estimate; it does not invent a baseline.
 
 ## Responsible AI
 
